@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This project has moved to **[ShowHiddenChannels in Sunbird-Plugins](https://github.com/ImmortalWhisper/Sunbird-Plugins/tree/main/plugins/ShowHiddenChannels)**. Find [current downloads and compatibility notes](https://github.com/ImmortalWhisper/Sunbird-Plugins#readme) there. This archive keeps previous releases available.
+
 # ShowHiddenChannels
 
 Browse the types of locked channels that Phoenix has already cached for a server. The plugin displays a compact preview above your account row in the sidebar. **Back** and **Next** page through the entries. Press **Details** or right-click a server and choose **Show Hidden Channels** to see the full list grouped by category.
